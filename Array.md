@@ -29,3 +29,28 @@ public:
 ---
 
 # 238. [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+
+
+
+*153: [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+31:   [Next Permutation](https://leetcode.com/problems/next-permutation/)
+34:   [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
+41:   [First Missing Positive](https://leetcode.com/problems/first-missing-positive/)
+42:   [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+84:   [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
+88:   [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+283:  [Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+349:  [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)
+380:  [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/)
+399:  [Evaluate Division](https://leetcode.com/problems/evaluate-division/)
+452:  [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/)
+529:  [Minesweeper](https://leetcode.com/problems/minesweeper/)
+560:  [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
+973:  [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
+977:  [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)
+994:  [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
+1010: [Pairs of Songs With Total Durations Divisible by 60](https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60/)
+1095: [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/)
+1169: [Invalid Transactions](https://leetcode.com/problems/invalid-transactions/)
+1235: [Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)
+1293: [Shortest Path in a Grid with Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/)
